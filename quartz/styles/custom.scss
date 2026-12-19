@@ -1,0 +1,23 @@
+@use "./base.scss";
+
+// put your custom CSS here!
+
+// Esquema SUNMAT (equivale al snippet sunmat.css de Obsidian).
+// Se aplica solo a las notas con  cssclasses: sunmat
+.sunmat {
+  strong {
+    color: #d0021b; // frase guía en negrita roja
+  }
+  .text-highlight {
+    background-color: #fff176; // Respuesta en amarillo
+    color: #1a1a1a;
+  }
+  h2 {
+    color: #d0021b; // rótulo "Resolución"
+  }
+}
+
+// Las tablas Dataview solo funcionan dentro de Obsidian: en la web se ocultan.
+pre:has(> code[data-language="dataview"]) {
+  display: none;
+}
